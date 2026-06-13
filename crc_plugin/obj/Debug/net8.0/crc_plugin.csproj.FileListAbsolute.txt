@@ -1,0 +1,11 @@
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\bin\Debug\net8.0\crc_plugin.deps.json
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\bin\Debug\net8.0\crc_plugin.dll
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\bin\Debug\net8.0\crc_plugin.pdb
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.AssemblyInfoInputs.cache
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.AssemblyInfo.cs
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.csproj.CoreCompileInputs.cache
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.dll
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\refint\crc_plugin.dll
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\crc_plugin.pdb
+C:\Users\sahil\Documents\Codex\crc_plugin\crc_plugin\obj\Debug\net8.0\ref\crc_plugin.dll
