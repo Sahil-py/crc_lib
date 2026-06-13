@@ -1,0 +1,9 @@
+## Ignore Visual Studio temporary files
+.vs/
+obj/
+# Ignore user-specific files
+*.user
+*.suo
+
+# Ignore build results except keep bin/ so DLLs stay tracked
+# bin/
